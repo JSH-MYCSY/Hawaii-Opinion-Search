@@ -1,0 +1,285 @@
+ 
+      NOT FOR PUBLICATION IN WEST'S HAWAI ʻI R EPORTS AND PACIFIC REPORTER  
+ 
+ 
+ 
+        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+  
+ 
+  
+ Electronically Filed 
+Intermediate Court of Appeals CAAP-24-0000604 27-NOV-2026 07:54 AM Dkt. 72 SO 
+NO. CAAP-24-0000604 
+IN THE INTERMEDIATE COURT OF APPEALS 
+OF THE STATE OF HAWAI ‘I 
+STATE OF 
+HAWAI ‘I, Plaintiff-Appellee,
+v. 
+EARL M. DECORTE, Defendant-Appellant 
+APPEAL FROM THE DISTRICT COURT OF THE FIRST CIRCUIT 
+HONOLULU DIVISION 
+(CASE NO. 1DTA-24-00454) 
+SUMMARY DISPOSITION ORDER 
+(By: Nakasone, Chief Judge, Leonard and Hiraoka, JJ.) 
+Defendant-Appellant Earl Decorte ( Decorte) challenges 
+his conviction for driving without a license ( DWOL). We vacate 
+and remand for a new trial, based on the trial court's failure 
+to make a pretrial voluntariness determination as required by Hawaii Revised Statutes ( HRS
+) § 621-26.  1
+Decorte appeals from the August 19, 2024 "Notice of 
+Entry of Judgment and/or Order and Plea/Judgment" ( Judgment ), 
+entered by the District Court of the First Circuit ( District 
+1 HRS § 621-26 (2016) precludes the admission of a confession or
+inculpatory statement into evidence at trial unless the court first finds
+that the confession or inculpatory statement was "voluntarily made."  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   
+  
+  
+ 
+  
+ 
+  
+ Court).2 Following a bench trial, Decorte was convicted of DWOL 
+in violation of HRS § 286-102 (2020) and sentenced to five days 
+in jail and various fines. 
+On appeal, Decorte raises three points of error 
+(POEs
+), contending that the District Court erred by (1) denying 
+Decorte's request for a voluntariness hearing and not properly informing him of his right to testify at such hearing; (2) admitting into evidence a letter that included Decorte's driving record but also contained testimonial hearsay that violated his right of confrontation; and (3) convicting Decorte 
+based on insufficient evidence.
+  3
+Upon careful review of the record and the briefs 
+submitted by the parties and having given due consideration to the arguments advanced and the issues raised, we resolve Decorte's POEs as follows. 
+On April 4, 2024, Plaintiff-Appellee State of Hawai ʻi 
+(State) filed a Complaint against Decorte for DWOL under HRS § 286-102. 
+The following record is from Decorte's August 19, 2024 
+bench trial. Honolulu Police Department Officer Jonathan Nasu (Officer Nasu ) testified that on April 1, 2024, he pulled 
+Decorte over for having "[d]ark tint and [an] expired safety 
+check." Over Decorte's HRS § 621-26 objection that a finding of 
+voluntariness had not been made, the District Court allowed Officer Nasu to testify that when he asked Decorte for his driver's license, Decorte responded that he "did not have" one. In overruling Decorte's objection, the District Court explained 
+2 The Honorable Harlan Kimura presided. 
+3 We have reorganized and consolidated Decorte's POEs for clarity.
+Although Decorte does not designate "insufficient evidence" as an explicit
+POE, he includes this argument in his other POEs. 
+2  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   
+  
+  that the issue of voluntariness "should have been brought up 
+previously" and that Decorte would have "the opportunity on cross-examination to question Officer Nasu." Officer Nasu then testified, without objection, that Decorte provided him with a 
+Hawaiʻi State ID indicating his date of birth. 
+Officer Nasu's body-worn camera ( BWC) footage was 
+entered into evidence as State's Exhibit B. The BWC footage 
+reflected that upon approach, Officer Nasu asked Decorte for his driver's license, to which Decorte responded, "Nope, I no more license bro." After Officer Nasu asked again if Decorte had a 
+license, Decorte responded, "I no more license, yeah." 
+The State moved to enter into evidence Exhibit A, a 
+four-page document that contained: (1) a one-page letter dated 
+May 7, 2024 from the prosecuting attorney to the Division of Motor Vehicle, Licensing, and Permits at the City and County of Honolulu ( DMV), requesting a certified copy of the record of 
+Decorte's driver's license status on the alleged April 1, 2024 violation date; (2) a one-page letter dated May 8, 2024 from the DMV (DMV Letter ) responding to the prosecutor's request, stating 
+that "OUR RECORDS INDICATE THAT ON THE VIOLATION DATE, [DECORTE] DID NOT HAVE A VALID HAWAII DRIVER'S LICENSE[,]" signed by "J. Windrath" ( Windrath ) on behalf of "Nilda I. Ocreto" ( Ocreto), 
+"Chief Licensing Examiner and Inspector"; and (3) a two-page "Drivers License Root Maintenance" print-out ( DMV Print-Out ). 
+The DMV Print-Out was prepared by the DMV and certified on May 8, 2024 by Ocreto, who also was a DMV custodian of records. The DMV Print-Out appeared to show that Decorte's driver's license expired in 2020. 
+Decorte objected to Exhibit A's admission, citing 
+"hearsay, foundation, and violation of the [C]onfrontation [C]lause[.]" On voir dire, Verna Tom ( Tom), another DMV 
+3
+  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  custodian of records, testified that the DMV Letter included in 
+Exhibit A did not "exist within [the DMV] database as a normal business record[.]" Windrath and Ocreto were not called as witnesses. 
+The District Court overruled Decorte's objection, 
+finding that Exhibit A fell under the "business record [hearsay] exception." 
+At the conclusion of trial, the District Court found 
+Decorte guilty of DWOL and held that Decorte's statements to Officer Nasu during the April 1, 2024 traffic stop were made 
+voluntarily, as follows: 
+Also there's an issue regarding the voluntariness.
+Now, if the defense had an issue regarding the
+voluntariness of [Decorte's] statements to Officer Nasu,
+the defense could have filed a motion to suppress under[HRPP] Rule 12(b)(3), which was not done. 
+Now, it does -- there is a provision statutorily that
+HRS [
+§] 621-26 does provide for a voluntariness hearing
+regarding any confession by [Decorte]. But if you look atthe body cam, it is clear that there is no issue as to thevoluntariness of the statements made by [Decorte]. 
+So if anything, today's trial could be constituted as
+part of the voluntariness hearing. So for all thosereasons, I do find that [Decorte] is guilty of operating amotor vehicle on April 1, 2024, without a valid driver
+license. 
+(Emphases added.) Decorte timely appealed the August 19, 2024 
+Judgment. 
+(1) Decorte contends the District Court erred by 
+admitting Decorte's statement to Officer Nasu that he did not 
+have a driver's license "without first conducting a 
+voluntariness hearing." The State concedes that the District Court erred by not holding a pretrial voluntariness hearing or determining the voluntariness of Decorte's statement prior to admitting it into evidence. The State, however, argues that the 
+4
+  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+  error was harmless under State v. Goers, 61 Haw. 198, 600 P.2d 
+1142 (1979), because the District Court ultimately found Decorte's statement to be voluntary based on Officer Nasu's BWC footage. The State similarly argues that the District Court's 
+failure to properly inform Decorte of his right to testify at a 
+voluntariness hearing was also harmless because "[n]othing [Decorte] could have testified to [at such a hearing] would have changed" the District Court's finding of voluntariness. 
+Subsequent to the close of briefing, the Hawai ʻi
+  
+Supreme Court decided State v. Tolentino, which held that 
+"Article I, sections 5 and 10 of the Hawai ʻi Constitution, and 
+HRS § 621-26 (2016) independently require a pretrial evidentiary 
+hearing to establish voluntariness before the factfinder hears an inculpatory statement[,]" thus explicitly "overrul[ing] Goers to the extent it permits voluntariness determinations after 
+trial begins." 158 Hawai ʻi 321, 332, 340, 592 P.3d 209, 220, 228 
+(2026). 
+Inculpatory statements include "any words spoken by the 
+defendant that allows the factfinder to infer guilt[,]" such as 
+"[e]xpress admissions relating to the charged or included offense, or facts establishing material elements[.]" Id. at 
+341, 592 P.3d at 229. 
+The erroneous admission of an inculpatory 
+statement without a mandatory HRS § 621-26 voluntariness determination is "evaluated under the harmless beyond a reasonable doubt" standard, but "[b]ecause the procedural violation [of failing to hold a pretrial voluntariness hearing] is a standalone injury, no postponed finding can supply what the law required before trial." Id. at 338, 340, 592 P.3d at 226, 228 (citation modified). Tolentino thus concluded that the 
+failure to hold such a pretrial voluntariness hearing is "not harmless [error]," and "[t]he remedy is a new trial." Id. at 
+341, 592 P.3d at 229. 
+5  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   
+ 
+  Here, Decorte's statement to Officer Nasu that he "did 
+not have" a driver's license was an "inculpatory statement" 
+under Tolentino. See id. The District Court failed to conduct 
+a pretrial voluntariness hearing regarding this statement. 
+Under Tolentino, this error was not harmless beyond a reasonable 
+doubt and warrants a new trial. See id.
+Where we remand for a new trial and the defendant has 
+raised an evidentiary sufficiency challenge, as Decorte does here in POE 3, we must conduct an evidentiary sufficiency 
+review. See State v. Davis, 133 Hawai ʻi 102, 104, 324 P.3d 912, 
+914 (2014) (holding that "a reviewing court is required to 
+address an express claim of insufficiency of the evidence prior to remanding for a new trial"). Because the review for 
+evidentiary sufficiency must be based on admissible evidence, we also address the evidentiary challenges raised in Decorte's POE 
+2. See State v. Wallace
+, 80 Hawai ʻi 382, 412, 910 P.2d 695, 725 
+(1996) (reviewing sufficiency of evidence for substantial 
+admissible evidence and by "disregarding the erroneously admitted evidence"). 
+(2) Decorte challenges the admission of Exhibit A 
+under the Confrontation Clause, relying on State v. Souleng, 
+134 Hawaiʻ i 465, 342 P.3d 884 (App. 2015) to argue that Exhibit A 
+"was created specifically for litigation purposes" and 
+"constituted testimonial hearsay" due to the inclusion of the DMV Letter. 
+The State responds that here, unlike in Souleng, "a 
+custodian of records for the DMV . . . appear[ed] at trial and was cross-examined," thus satisfying the Confrontation Clause. 
+Decorte's argument has merit, to the extent that it 
+applies to the DMV Letter. The DMV Letter was written in response to the prosecutor's request for Decorte's "driver's license status on the violation date" and indicated that "on the 
+6  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   violation date, [Decorte] did not have a valid Hawaii driver's 
+license." Accordingly, the DMV Letter was a testimonial 
+statement. See Souleng, 134 Hawai ʻi at 472, 342 P.3d at 891 
+(concluding that a similar letter from the DMV was testimonial 
+because it "was prepared for use at trial; was created for the sole purpose of providing evidence against [the defendant]; set forth [the clerk]'s interpretation of what the records of the Driver License Section contain or show; and served as substantive evidence against [the defendant]" (citation modified)). The DMV Letter in this case was signed by Windrath 
+"for" Ocreto, but neither Ocreto as the signatory of the DMV 
+Letter, or Windrath, as the signatory's purported representative, testified at trial. Similar to the circumstances in Souleng, Decorte did not have a prior opportunity to cross-examine either Windrath or Ocreto, and the State did not show that they were unavailable to testify. See
+id. at 472-73, 342 P.3d at 891-92. Accordingly, the admission 
+of the DMV Letter in Exhibit A violated Decorte's right of 
+confrontation and was erroneous. See State v. Grace
+, 107 Hawai ʻi 
+133, 138-39, 111 P.3d 28, 33-34 (App. 2005) (reviewing questions 
+of constitutional law, including the Confrontation Clause, under the right/wrong standard). 
+Decorte also argues that "Exhibit A" -- presumably in 
+its entirety, including the DMV Print-Out -- "does not qualify 
+as a hearsay exception under [Hawai ʻi Rules of Evidence ( HRE) 
+Rule] 803(b)(8)" because "[t]he State failed to lay proper 
+foundation and did not introduce any testimony to prove whether the contents of Exhibit A sets out the activities of the office 
+or agency." The State responds that even if the DMV Letter "was 
+inadmissible based on Souleng," the DMV Print-Out included in 
+Exhibit A "was admissible[.]" 
+7
+  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+  Decorte incorrectly argues that the public records 
+hearsay exception under HRE Rule 803(b)(8) is inapplicable. The 
+DMV Print-Out was a document signed by an appropriate custodian or records, certifying that the document reflects official 
+records containing Decorte's driving record, "and sets forth the 
+activities of [the DMV] that are authorized by law to be recorded." The DMV Print-Out met the requirements for admission under the HRE Rule 803(b)(8) public records exception to the hearsay rule. See State v. Saxton, No. CAAP-16-0000323, 2020 WL 507965, at *2 (Haw. App. Jan. 31, 2020) (SDO) (holding that a 
+similar DMV print-out "was a self-authenticated public record"); 
+State v. Bailey, No. 29558, 2011 WL 5821889, at *3-4 (Haw. App. Nov. 18, 2011) (mem. op.) (holding that a Maui County DMV print-out indicating that a defendant's driver's license had expired was a "properly admitted self-authenticated public record" under HRE Rule 803(b)(8)). The admission of the DMV Print-Out within 
+Exhibit A was not erroneous. See State v. Machado, 109 Hawai ʻi 
+445, 450, 127 P.3d 941, 946 (2006) (reviewing the admissibility 
+of evidence under a hearsay exception under the right/wrong standard). 
+(3) Decorte argues that "[a]bsent the admission [of 
+his statement that he did not have a driver's license to] 
+Officer Nasu, there is insufficient evidence to support 
+De[c]orte's conviction" and therefore, "the conviction must be reversed." 
+"Evidence adduced in the trial court must be 
+considered in the strongest light for the prosecution." State
+v. Kalaola, 124 Hawaiʻi 43, 49, 237 P.3d 1109, 1115 (2010) 
+(citation modified). "'Substantial evidence' as to every 
+material element of the offense charged is credible evidence which is of sufficient quality and probative value to enable a 
+8  
+       NOT FOR PUBLICATION IN WEST'S HAWAI ʻI REPORTS AND PACIFIC REPORTER 
+ 
+ 
+   
+ 
+  
+ 
+   
+    person of reasonable caution to support a conclusion." Id.
+(citation omitted). 
+Here, Officer Nasu identified "Earl Decorte" in court 
+as the person he cited for DWOL. The DMV Print-Out indicated 
+that the driver's license of a person named "Earl Monoiki 
+Decorte" had expired in 2020. 
+"Earl Monoiki Decorte's" date of 
+birth, listed on the DMV Print-Out, matched the date of birth 
+noted on the Hawai ʻi State ID that Decorte provided to Officer 
+Nasu at the traffic stop. We conclude there was substantial 
+admissible evidence to convict Decorte for DWOL under HRS § 286-
+102. 
+See Davis, 133 Hawai ʻi at 104, 324 P.3d at 914; Wallace, 80 
+Hawaiʻi at 412, 910 P.2d at 725. 
+For the foregoing reasons, we vacate the August 19, 
+2024 Judgment, entered by the District Court of the First 
+Circuit, and remand for new trial. 
+DATED: Honolulu, Hawai ‘i
+, November 27, 2026. 
+On the briefs: 
+ 
+David S.H. Cho, 
+Deputy Public Defender
+for Defendant-Appellant. 
+ 
+Robert T. Nakatsuji,
+Deputy Prosecuting Attorney 
+City and County of Honolulu for Plaintiff-Appellee. /s/ Karen T. NakasoneChief Judge 
+/s/ Katherine G. Leonard
+Associate Judge
+ 
+/s/ Keith K. Hiraoka
+Associate Judge
+9
+ 
